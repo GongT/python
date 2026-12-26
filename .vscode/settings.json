@@ -1,0 +1,7 @@
+{
+	"python.useEnvironmentsExtension": true,
+	"debugpy.showPythonInlineValues": true,
+	"python-envs.defaultEnvManager": "ms-python.python:venv",
+	"python-envs.defaultPackageManager": "ms-python.python:uv",
+	"python.terminal.useEnvFile": true,
+}

@@ -1,0 +1,18 @@
+# generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+i18n.pot
+*.mo
+
+# Virtual environments
+.venv
+
+# Env file
+.env
+
+# IDE files
+.vscode/local-history
